@@ -688,15 +688,15 @@ groups:
 
       - name: C#
         category: technology
-        level: 2
+        level: 3
         years: 1
-        lastUsed: 2022
+        lastUsed: 2026
 
       - name: .NET
         category: technology
-        level: 2
+        level: 3
         years: 1
-        lastUsed: 2022
+        lastUsed: 2026
 
       - name: Go
         category: technology
